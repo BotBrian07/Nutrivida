@@ -1,0 +1,40 @@
+# Dependencias ignoradas por git
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# Caché y archivos temporales
+*.log
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Node modules (si usas npm)
+node_modules/
+
+# Composer
+vendor/
+composer.lock
+
+# IDE
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Archivos compilados
+*.class
+*.jar
+
+# Base de datos local
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploads
+public/uploads/*
+!public/uploads/.gitkeep
